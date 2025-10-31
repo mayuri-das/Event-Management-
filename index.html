@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Event Management Site</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="itsmechinmoy" />
+    <meta property="og:title" content="Event Management Site" />
+    <meta property="og:description" content="Explore events and register today!" />
+    <meta property="og:image" content="" />
+    <meta property="og:url" content="/" />
+    <link href="styles.css" rel="stylesheet" type="text/css" />
+    <script src="script.js" defer></script>
+    <script src="calendar.js" defer></script>
+    <link href="https://cdn.jsdelivr.net/npm/@uvarov.frontend/vanilla-calendar/build/vanilla-calendar.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@uvarov.frontend/vanilla-calendar/build/vanilla-calendar.min.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">
+          <img src="images/logo.png" alt="Site Logo" width="50" />
+        </a>
+        <button class="menu-toggle">☰</button>
+        <ul class="nav-links">
+          <li id="auth-link"></li>
+          <li>
+            <a href="#" id="calendar-link">Calendar</a>
+          </li>
+          <li>
+            <a href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <div id="calendar-dropdown" class="calendar-dropdown">
+        <div id="calendar"></div>
+      </div>
+    </header>
+    <section id="hero">
+      <h1>Welcome to Event Management</h1>
+      <p class="hero">Explore events and register today!</p>
+    </section>
+    <section id="upcoming-events">
+      <h2>Upcoming Events</h2>
+      <div class="event-container">
+        <article class="event-card">
+          <div class="event-image">
+            <img src="images/tech.jpeg" alt="Event Image">
+          </div>
+          <h3>Tech Innovators Summit 2025</h3>
+          <p class="date">Date: 10-03-2025</p>
+          <p>Join industry leaders for a day of tech discussions, AI advancements, and future trends.</p>
+          <a href="auth.html?event=Tech%20Innovators%20Summit%202025" class="btn">Register</a>
+        </article>
+        <article class="event-card">
+          <div class="event-image">
+            <img src="images/culture.jpg" alt="Event Image">
+          </div>
+          <h3>Cultural Fest</h3>
+          <p class="date">Date: 05-04-2025</p>
+          <p>A celebration of music, dance, and art! Participate in competitions and live performances.</p>
+          <a href="auth.html?event=Cultural%20Fest" class="btn">Register</a>
+        </article>
+      </div>
+      <h2>Previous Events</h2>
+      <div class="event-container">
+        <article class="event-card">
+          <div class="event-image">
+            <img src="images/hackathon.jpg" alt="Event Image">
+          </div>
+          <h3>Hackathon 2024: Code for Change</h3>
+          <p class="date">Date: 15-01-2024</p>
+          <p>A 24-hour coding marathon where students built innovative solutions for real-world problems. The winning team developed an AI-powered education assistant</p>
+        </article>
+        <article class="event-card">
+          <div class="event-image">
+            <img src="images/sports.webp" alt="Event Image">
+          </div>
+          <h3>Sports Meet 2024</h3>
+          <p class="date">Date: 05-12-2024</p>
+          <p>A thrilling event filled with athletics, football, and relay races. The inter-department cricket final was the highlight of the event, drawing huge crowds</p>
+        </article>
+        <article class="event-card">
+          <div class="event-image">
+            <img src="images/entrepreneurship.avif" alt="Event Image">
+          </div>
+          <h3>Entrepreneurship Workshop</h3>
+          <p class="date">Date: 20-10-2024</p>
+          <p>A hands-on workshop guiding students on how to turn their startup ideas into reality. Conducted by successful entrepreneurs and investors</p>
+        </article>
+      </div>
+    </section>
+    <section id="featured-events">
+      <h2>Featured Events</h2>
+      <div class="event-container">
+        <article class="event-card">
+          <div class="event-image">
+            <img src="images/tech.jpeg" alt="Event Image">
+          </div>
+          <h3>Tech Innovators Summit 2025</h3>
+          <p class="date">Date: 10-03-2025</p>
+          <p>Join industry leaders, innovators, and students for an inspiring day of tech discussions, AI advancements, and future trends. Featuring keynote speakers from Google and Microsoft</p>
+          <a href="auth.html?event=Tech%20Innovators%20Summit%202025" class="btn">Register</a>
+        </article>
+        <article class="event-card">
+          <div class="event-image">
+            <img src="images/culture.jpg" alt="Event Image">
+          </div>
+          <h3>Cultural Fest</h3>
+          <p class="date">Date: 05-04-2025</p>
+          <p>A celebration of music, dance, and art! Participate in various competitions, enjoy live performances, and experience the cultural diversity of our college</p>
+          <a href="auth.html?event=Cultural%20Fest" class="btn">Register</a>
+        </article>
+      </div>
+    </section>
+    <footer>
+      <p>© 2025 Event Management</p>
+      <p>
+        <a href="/contact.html">Contact Us</a>
+      </p>
+    </footer>
+  </body>
+</html>

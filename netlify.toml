@@ -1,0 +1,31 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# API redirects (processed first)
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+  force = true
+
+# Specific static files with higher priority
+[[redirects]]
+  from = "/auth.html"
+  to = "/auth.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact.html"
+  status = 200
+  force = true
+
+# Catch-all for SPA routing with lower priority
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  # Add a condition to avoid infinite loops
+  conditions = { File = "!/index.html" }

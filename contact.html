@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Event Management Site | Contact Us</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="itsmechinmoy" />
+    <meta property="og:title" content="Event Management Site | Contact Us" />
+    <meta property="og:description" content="Connect with our event team. Get support, ask questions, or provide feedback about our events." />
+    <meta property="og:image" content="" />
+    <meta property="og:url" content="/contact" />
+    <link href="styles.css" rel="stylesheet" type="text/css" />
+    <script src="script.js" defer></script>
+    <script src="calendar.js" defer></script>
+    <link href="https://cdn.jsdelivr.net/npm/@uvarov.frontend/vanilla-calendar/build/vanilla-calendar.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@uvarov.frontend/vanilla-calendar/build/vanilla-calendar.min.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">
+          <img src="images/logo.png" alt="Site Logo" width="50" />
+        </a>
+        <button class="menu-toggle">☰</button>
+        <ul class="nav-links">
+          <li>
+            <a href="index.html">Home</a>
+          </li>
+          <li id="auth-link"></li>
+          <li>
+            <a href="#" id="calendar-link">Calendar</a>
+          </li>
+        </ul>
+      </nav>
+      <div id="calendar-dropdown" class="calendar-dropdown">
+        <div id="calendar"></div>
+      </div>
+    </header>
+    <section id="contact">
+      <div class="form-container">
+        <h1>Get in Touch</h1>
+        <form id="contact-form">
+          <label for="name">Full Name:</label>
+          <input type="text" id="name" name="name" placeholder="John Doe" required />
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="john.doe@example.com" required />
+          <label for="event">Related Event (Optional):</label>
+          <select id="event" name="event">
+            <option value="">Select an Event</option>
+            <option value="Tech Innovators Summit 2025">Tech Innovators Summit 2025</option>
+            <option value="Cultural Fest">Cultural Fest</option>
+            <option value="Other">Other</option>
+          </select>
+          <label for="message">Your Message:</label>
+          <br>
+          <textarea id="message" name="message" placeholder="Type your message here..." rows="5" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+    <footer>
+      <p>© 2025 Event Management</p>
+      <p>
+        <a href="/contact.html">Contact Us</a>
+      </p>
+    </footer>
+  </body>
+</html>

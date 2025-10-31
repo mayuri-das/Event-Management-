@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Event Management Site | Login & Register</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="itsmechinmoy" />
+    <meta property="og:title" content="Event Management Site | Login & Register" />
+    <meta property="og:description" content="Log in or register to manage your event registrations and profile." />
+    <meta property="og:image" content="" />
+    <meta property="og:url" content="/auth" />
+    <link href="styles.css" rel="stylesheet" type="text/css" />
+    <script src="script.js" defer></script>
+    <script src="calendar.js" defer></script>
+    <link href="https://cdn.jsdelivr.net/npm/@uvarov.frontend/vanilla-calendar/build/vanilla-calendar.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@uvarov.frontend/vanilla-calendar/build/vanilla-calendar.min.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">
+          <img src="images/logo.png" alt="Site Logo" width="50" />
+        </a>
+        <button class="menu-toggle">☰</button>
+        <ul class="nav-links">
+          <li>
+            <a href="#" id="calendar-link">Calendar</a>
+          </li>
+          <li>
+            <a href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <div id="calendar-dropdown" class="calendar-dropdown">
+        <div id="calendar"></div>
+      </div>
+    </header>
+    <section id="auth">
+      <div class="form-container">
+        <h1>Login or Register</h1>
+        <div class="tab-buttons">
+          <button class="tab active" data-tab="login">Login</button>
+          <button class="tab" data-tab="register">Register</button>
+        </div>
+        <form id="login-form" class="auth-form active" action="/api/auth/login" method="POST" onsubmit="console.log('Login form submitted via HTML onsubmit');">
+          <label for="login-enrollmentId">Enrollment ID:</label>
+          <input type="text" id="login-enrollmentId" name="enrollmentId" placeholder="ADTU/0/2024-27/BCAO/002" required />
+          <label for="login-password">Password:</label>
+          <input type="password" id="login-password" name="password" placeholder="Enter your password" required />
+          <button type="submit">Login</button>
+        </form>
+        <form id="register-form" class="auth-form" onsubmit="console.log('Register form submitted via HTML onsubmit');">
+          <label for="register-name">Full Name:</label>
+          <input type="text" id="register-name" name="name" placeholder="John Doe" required />
+          <label for="register-email">Email:</label>
+          <input type="email" id="register-email" name="email" placeholder="john.doe@example.com" required />
+          <label for="register-enrollmentId">Enrollment ID:</label>
+          <input type="text" id="register-enrollmentId" name="enrollmentId" placeholder="ADTU/0/2024-27/BCAO/002" required />
+          <label for="register-password">Password:</label>
+          <input type="password" id="register-password" name="password" placeholder="Enter your password" minlength="6" required />
+          <label for="event">Select Event:</label>
+          <select id="event" name="event">
+            <option value="Tech Innovators Summit 2025">Tech Innovators Summit 2025</option>
+            <option value="Cultural Fest">Cultural Fest</option>
+          </select>
+          <button type="submit">Register</button>
+        </form>
+      </div>
+    </section>
+    <footer>
+      <p>© 2025 Event Management</p>
+      <p>
+        <a href="/contact.html">Contact Us</a>
+      </p>
+    </footer>
+    <script>
+      console.log("Inline script loaded");
+      document.getElementById("register-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        console.log("Inline register form submitted");
+      });
+    </script>
+  </body>
+</html>
